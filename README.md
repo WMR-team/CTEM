@@ -4,7 +4,7 @@
 
 The CTEM is a semantic segmentation dataset comprises of images captured using a wheeled mobile robot (WMR) in an emulated martian test yard. The dataset provides 2402 images (540x960) and ground-truth masks for 6 classes.
 
-
+![CTEM sample images](https://github.com/WMR-team/CTEM/tree/master/samples/CTEM_sample_images.png)
 
 **Instructions**
 
